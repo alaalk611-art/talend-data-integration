@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:FileExcelConnection xmi:id="_iWXiMcriEe-WPtEIXDewSQ" name="country" dataPackage="_iWXiMsriEe-WPtEIXDewSQ" Server="Localhost 127.0.0.1" FilePath="C:/Users/Dell/Desktop/DOCK-EXAMEN/Data/Dataset_eval_final (1).xlsx" Encoding="UTF-8" UseHeader="true" HeaderValue="1" FirstLineCaption="true" SheetName="Country" firstColumn="1" thousandSeparator="','" decimalSeparator="'.'" sheetList="Country:w&#xA;" generationMode="EVENT_MODE">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+    <sheetColumns>D</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_iWXiMsriEe-WPtEIXDewSQ" name="default" dataManager="_iWXiMcriEe-WPtEIXDewSQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_iWXiM8riEe-WPtEIXDewSQ" id="_EsFDkMriEe-WPtEIXDewSQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_iWXiNMriEe-WPtEIXDewSQ" label="Country" length="36" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_iWXiNcriEe-WPtEIXDewSQ" label="Alpha_2_code" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_iWXiNsriEe-WPtEIXDewSQ" label="Alpha_3_code" length="3" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_iWXiN8riEe-WPtEIXDewSQ" label="Numeric" length="3" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

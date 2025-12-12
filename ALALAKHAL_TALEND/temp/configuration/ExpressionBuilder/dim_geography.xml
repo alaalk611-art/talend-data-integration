@@ -1,0 +1,37 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<expression:EMFExpression xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:expression="http:///expression.ecore" id="tMap_1=>" expression="(row1.City_adress_facturation != null ? row1.City_adress_facturation : &quot;&quot;) + &quot;, &quot; +&#xA;(row1.State_adress_facturation != null ? row1.State_adress_facturation : &quot;&quot;) + &quot;, &quot; +&#xA;(row2.Alpha_2_code != null ? row2.Alpha_2_code : &quot;&quot;)">
+  <variables name="row1.Row_ID" value="null" talendType="id_Integer" nullable="true"/>
+  <variables name="row1.Order_ID" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Order_Date" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Ship_Date" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Ship_Mode" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Customer_ID" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Customer_Name" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Segment" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Postal_Code" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.City_adress_facturation" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.State_adress_facturation" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Country_adress_facturation" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Region" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Market" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Product_ID" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Category" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Sub_Category" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Product_Name" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Sales" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Quantity_ordered" value="null" talendType="id_Integer" nullable="true"/>
+  <variables name="row1.Discount" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Profit" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Shipping_Cost" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Order_Priority" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Ship_id" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.City_adress_shipment" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.State_adress_shipment" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Country_adress_shipment" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row1.Quantity_shipped" value="null" talendType="id_Integer" nullable="true"/>
+  <variables name="row1.packages" value="null" talendType="id_Integer" nullable="true"/>
+  <variables name="row2.Country" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row2.Alpha_2_code" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row2.Alpha_3_code" value="null" talendType="id_String" nullable="true"/>
+  <variables name="row2.Numeric" value="null" talendType="id_Integer" nullable="true"/>
+</expression:EMFExpression>

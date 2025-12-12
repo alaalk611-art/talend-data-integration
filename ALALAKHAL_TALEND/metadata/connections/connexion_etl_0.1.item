@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore">
+  <TalendMetadata:DatabaseConnection xmi:id="_-oQjIMrlEe-DWfeh71bGTg" name="connexion_etl" id="_sWteYMrlEe-DWfeh71bGTg" label="connexion_etl" dataPackage="_-q9R0MrlEe-DWfeh71bGTg" DatabaseType="MySQL" DriverClass="com.mysql.cj.jdbc.Driver" URL="jdbc:mysql://localhost:3306/benlakhal_ala_etl?noDatetimeStringSync=true" dbVersionString="MYSQL_8" Port="3306" Username="root" Password="" ServerName="localhost" DatasourceName="" FileFieldName="" SID="benlakhal_ala_etl" SqlSynthax="" StringQuote="" NullChar="" DbmsId="mysql_id" ProductId="MYSQL" AdditionalParams="noDatetimeStringSync=true" StandardSQL="true" SQLMode="false" UiSchema="">
+    <taggedValue xmi:id="_-oS_YMrlEe-DWfeh71bGTg" tag="Is Conn Need Reload" value="false"/>
+    <taggedValue xmi:id="_-oksMMrlEe-DWfeh71bGTg" tag="package filter" value=""/>
+    <taggedValue xmi:id="_-orZ4MrlEe-DWfeh71bGTg" tag="Status" value=""/>
+    <taggedValue xmi:id="_-orZ4crlEe-DWfeh71bGTg" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_-orZ4srlEe-DWfeh71bGTg" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_-orZ48rlEe-DWfeh71bGTg" tag="Description" value=""/>
+    <taggedValue xmi:id="_-orZ5MrlEe-DWfeh71bGTg" tag="Author" value=""/>
+    <taggedValue xmi:id="_-orZ5crlEe-DWfeh71bGTg" tag="otherParameter"/>
+    <taggedValue xmi:id="_-quBQMrlEe-DWfeh71bGTg" tag="DB ProductName" value="MySQL"/>
+    <taggedValue xmi:id="_-quBQcrlEe-DWfeh71bGTg" tag="DB ProductVersion" value="10.4.24-MariaDB"/>
+    <taggedValue xmi:id="_-quBQsrlEe-DWfeh71bGTg" tag="DB IdentifierQuoteString" value="`"/>
+    <parameters xmi:id="_-oS_YcrlEe-DWfeh71bGTg" key="CONN_PARA_KEY_USERNAME" value="root"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_-q9R0MrlEe-DWfeh71bGTg" name="benlakhal_ala_etl" dataManager="_-oQjIMrlEe-DWfeh71bGTg"/>
+</xmi:XMI>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendJSON="http://www.talend.org/json" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendJSON:JSONFileConnection xmi:id="_rO8lEMrlEe-DWfeh71bGTg" name="eval" dataPackage="_rO8lGMrlEe-DWfeh71bGTg" JSONFilePath="C:/Users/Dell/Desktop/DOCK-EXAMEN/Data/discount_eval (1).json" Encoding="UTF-8" readbyMode="JSONPATH">
+    <schema xmi:id="_rO8lEcrlEe-DWfeh71bGTg" LimitBoucle="50" AbsoluteXPathQuery="$[*]">
+      <schemaTargets xmi:id="_rO8lEsrlEe-DWfeh71bGTg" RelativeXPathQuery="Discount_ID" TagName="Discount_ID"/>
+      <schemaTargets xmi:id="_rO8lE8rlEe-DWfeh71bGTg" RelativeXPathQuery="Discount_amount" TagName="Discount_amount"/>
+      <schemaTargets xmi:id="_rO8lFMrlEe-DWfeh71bGTg" RelativeXPathQuery="Discount_name" TagName="Discount_name"/>
+      <schemaTargets xmi:id="_rO8lFcrlEe-DWfeh71bGTg" RelativeXPathQuery="Discount_MediaType" TagName="Discount_MediaType"/>
+      <schemaTargets xmi:id="_rO8lFsrlEe-DWfeh71bGTg" RelativeXPathQuery="Discount_Launch_Date" TagName="Discount_Launch_Date"/>
+      <schemaTargets xmi:id="_rO8lF8rlEe-DWfeh71bGTg" RelativeXPathQuery="Discount_End_Date" TagName="Discount_End_Date"/>
+    </schema>
+  </TalendJSON:JSONFileConnection>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_rO8lGMrlEe-DWfeh71bGTg" name="default" dataManager="_rO8lEMrlEe-DWfeh71bGTg">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_rO8lGcrlEe-DWfeh71bGTg" id="_S9kE0MrlEe-DWfeh71bGTg" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_rO8lGsrlEe-DWfeh71bGTg" label="Discount_ID" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_rO8lG8rlEe-DWfeh71bGTg" label="Discount_amount" length="5" precision="4" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_rO8lHMrlEe-DWfeh71bGTg" label="Discount_name" length="17" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_rO8lHcrlEe-DWfeh71bGTg" label="Discount_MediaType" length="8" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_rO8lHsrlEe-DWfeh71bGTg" label="Discount_Launch_Date" length="-1" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_rO8lH8rlEe-DWfeh71bGTg" label="Discount_End_Date" length="-1" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
